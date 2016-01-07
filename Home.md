@@ -1,0 +1,3 @@
+Welcome to the AsianFlashCard wiki!
+
+AsianFlashCard is a 3-sided flash card program designed for use with languages that have non-phonetic or partially non-phonetic orthography (such as Chinese, Japanese, Ancient Egyptian, etc.). For example, instead of the normal 2-sided flash card (i.e., Chinese on one side and English on the other), one can define a 3-sided flash card (i.e., Chinese character on side 1, Pinyin on side 2, and English on side 3). The program also provides a simple editor for creating and modifying flash card sets and a scratch pad for drawing with the cursor (for writing Chinese characters, for example).
